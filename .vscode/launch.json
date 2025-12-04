@@ -1,0 +1,6 @@
+{
+  "type": "node",
+  "request": "launch",
+  "name": "Debug TS Node",
+  "program": "${workspaceFolder}/index.ts"
+}

@@ -1,0 +1,6 @@
+{
+  "watch": ["./"],
+  "ignore": ["*.swp", "*.swx", "*.tmp", ".git", "node_modules"],
+  "ext": "ts,js,json",
+  "delay": "0"
+}

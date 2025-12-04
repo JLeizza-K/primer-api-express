@@ -1,0 +1,25 @@
+{
+  "name": "primer-api-express",
+  "version": "1.0.0",
+  "description": "my first api with nodejs and expresspnp",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon --delay 10 --exec node --loader ts-node/esm index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.22.0",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.8",
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.1",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
